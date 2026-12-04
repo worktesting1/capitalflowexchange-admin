@@ -47,7 +47,7 @@ const CustomerDetails = ({ toggleDepositStatus, toggleWithdrawalStatus }) => {
     gender,
     maritalstatus,
     status,
-    userpass
+    userpass,earnMonthly
   } = userDetails;
 
   const symbol = "$";
@@ -333,8 +333,8 @@ const CustomerDetails = ({ toggleDepositStatus, toggleWithdrawalStatus }) => {
           />
         </div>
         <div className="add_food_item_form_item_eigth">
-          <p className="add_food_item_form_labels">Address</p>
-          <input defaultValue={address} className="food_item_inputs" />
+          <p className="add_food_item_form_labels">Earn monthly</p>
+          <input defaultValue={earnMonthly} className="food_item_inputs" />
         </div>
         <div className="add_food_item_form_item_eigth">
           <p className="add_food_item_form_labels">Gender</p>
